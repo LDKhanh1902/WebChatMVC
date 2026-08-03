@@ -1,11 +1,12 @@
-# TODO - Web Chat 2 người (A - B)
+# TODO - Deploy Web Chat lên Render
 
 ## Steps
-- [x] 1. Add SignalR package to csproj
-- [x] 2. Create Models (User, ChatMessage, ChatStore)
-- [x] 3. Create ChatHub.cs
-- [x] 4. Update Program.cs (session, SignalR, map /chatHub)
-- [x] 5. Create ChatController (Login, Index, History, Logout)
-- [x] 6. Create Views (Login.cshtml, Index.cshtml)
-- [x] 7. Download SignalR JS client to wwwroot
-- [x] 8. Build and verify
+- [ ] 1. Add Microsoft.Data.Sqlite package
+- [ ] 2. Create Database helper (SQLite) - lưu tin nhắn + tài khoản
+- [ ] 3. Update ChatStore to use SQLite
+- [ ] 4. Update ChatController to use SQLite users
+- [ ] 5. Update Program.cs for production / Render
+- [ ] 6. Create Dockerfile (multi-stage)
+- [ ] 7. Create render.yaml
+- [ ] 8. Update README with deploy guide
+- [ ] 9. Build and verify
