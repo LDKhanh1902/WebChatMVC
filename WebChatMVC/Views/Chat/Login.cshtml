@@ -1,0 +1,46 @@
+@{
+    ViewData["Title"] = "Đăng nhập";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5" style="max-width: 420px;">
+    <div class="card shadow">
+        <div class="card-header bg-primary text-white text-center">
+            <h5 class="mb-0">💬 Web Chat - Đăng nhập</h5>
+        </div>
+        <div class="card-body">
+            @if (!string.IsNullOrEmpty(ViewBag.Error as string))
+            {
+                <div class="alert alert-danger py-2">@ViewBag.Error</div>
+            }
+
+            <form method="post" asp-action="Login">
+                <div class="mb-3">
+                    <label class="form-label">Tên đăng nhập</label>
+                    <select name="username" class="form-select" required>
+                        <option value="">-- Chọn tài khoản --</option>
+                        <option value="A">A</option>
+                        <option value="B">B</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Mật khẩu</label>
+                    <input type="password" name="password" class="form-control" required
+                           placeholder="Nhập mật khẩu" />
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">Đăng nhập</button>
+            </form>
+
+            <hr />
+
+            <div class="text-muted small">
+                <strong>Hai tài khoản demo:</strong><br />
+                A / a123<br />
+                B / b123
+            </div>
+        </div>
+    </div>
+</div>
+
